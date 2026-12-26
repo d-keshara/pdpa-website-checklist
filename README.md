@@ -179,4 +179,4 @@ Found a mistake or a newer rule? Open an issue with the section number and a lin
 
 ## Author and licence
 
-Made by [Dhananjana Keshara](https://github.com/d-keshara). Released under the [MIT License](LICENSE), so you can use and adapt it for client work.
+Made by [Dhananjana Keshara (D. Kezara)](https://github.com/d-keshara). Released under the [MIT License](LICENSE), so you can use and adapt it for client work.
